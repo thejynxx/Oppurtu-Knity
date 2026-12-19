@@ -40,7 +40,7 @@
 - **Database:** [PostgreSQL / MongoDB / Firebase / MySQL]
 - **Tools:** [Git / Docker / Figma / GitHub Actions]
 
-## 🚀 Getting Started
+## 🚀 Getting Started..
 
 Follow these instructions to get a local copy of **Oppurtu-Knity** up and running on your machine.
 
